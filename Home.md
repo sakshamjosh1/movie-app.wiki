@@ -25,11 +25,19 @@ A responsive web app that:
 ### Running Locally
 
 **1. Clone the repository**
-* `git clone https://github.com/your-username/movie-app.git`
-* `cd movie-app`
+
+```
+git clone https://github.com/your-username/movie-app.git
+```
+```
+cd movie-app
+```
 
 **2. Add your TMDB API key**
-Add: `const API_KEY = "YOUR_TMDB_API_KEY"; // Replace with your key`
+Add:
+```
+const API_KEY = "YOUR_TMDB_API_KEY"; // Replace with your key
+```
 
 **3. Open `index.html` in a browser**
 
@@ -49,4 +57,18 @@ Each movie card shows:
 
 ### 🎥 Responsive Design
 Works on desktop of any resolution.
+
+
+# 4. Project Structure
+
+```
+movie-app/  
+├── index.html          # Main HTML file  
+├── styles/  
+│   └── style.css       # All CSS styles  
+├── scripts/  
+│   ├── script.js       # Fetches & displays movies 
+├── assets/             # Logos, icons, etc.  
+└── README.md           # Basic project info  
+```
 
