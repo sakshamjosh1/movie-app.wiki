@@ -59,7 +59,7 @@ Works on desktop of any resolution.
 
 
 
-# 4. Project Structure
+## 4. Project Structure
 
 ```
 movie-app/  
@@ -73,7 +73,7 @@ movie-app/
 ```
 
 
-# 5. Deployment
+## 5. Deployment
 
 ### Option-1: GitHub Pages
 
