@@ -72,3 +72,16 @@ movie-app/
 └── README.md           # Basic project info  
 ```
 
+# 5. Deployment
+
+### Option-1: GitHub Pages
+
+* Go to Settings > Pages in your GitHub repo.
+* Select main branch (or gh-pages).
+* Wait a minute, then visit:
+```
+https://sakshamjosh1.github.io/movie-app/
+```
+
+
+
