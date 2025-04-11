@@ -1,0 +1,52 @@
+# 🎬 Movie App Wiki Documentation
+
+## 1. Project Overview
+
+A responsive web app that:
+* Fetches movies from TMDB API
+* Allows searching by movie name
+* Displays ratings, overviews, and posters
+* Deployed on GitHub Pages
+
+### Tech Stack:
+
+* HTML, CSS, JavaScript
+* **API:** [The Movie Database](https://www.themoviedb.org/)
+
+
+## 2. Setup & Installation
+
+### Prerequisites
+
+* TMDB API Key ([Get it here](https://www.themoviedb.org/settings/api))
+* A modern browser (Chrome, Firefox, Edge)
+*  Git (optional, for cloning)
+
+### Running Locally
+
+**1. Clone the repository**
+* `git clone https://github.com/your-username/movie-app.git`
+* `cd movie-app`
+
+**2. Add your TMDB API key**
+Add: `const API_KEY = "YOUR_TMDB_API_KEY"; // Replace with your key`
+
+**3. Open `index.html` in a browser**
+
+## 3. Features
+
+### 🔍 Search Movies
+* Type in the search bar to filter movies.
+* Results update instantly (or on button press).
+
+### ⭐ Ratings & Overview
+
+Each movie card shows:
+* Poster image
+* Title
+* TMDB rating (e.g., ⭐ 7.8/10)
+* Overview (short description)
+
+### 🎥 Responsive Design
+Works on desktop of any resolution.
+
